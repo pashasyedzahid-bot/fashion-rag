@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fashion-pdf-rag"
+version = "0.1.0"
+description = "A Streamlit RAG chatbot for fashion and apparel PDF documents"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "streamlit",
+    "openai",
+    "lancedb",
+    "sentence-transformers==3.3.1",
+    "transformers==4.46.3",
+    "tokenizers==0.20.3",
+    "huggingface-hub==0.27.1",
+    "torch==2.5.1",
+    "PyMuPDF",
+    "llama-index-core",
+]
+
+[project.scripts]
+fashion-rag-ingest = "ingest:main"
+fashion-rag-app = "app:main"
+
+[tool.setuptools]
+py-modules = ["app", "ingest", "rag"]

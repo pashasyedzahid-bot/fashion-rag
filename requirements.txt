@@ -1,0 +1,10 @@
+streamlit
+openai
+lancedb
+sentence-transformers==3.3.1
+transformers==4.46.3
+tokenizers==0.20.3
+huggingface-hub==0.27.1
+torch==2.5.1
+PyMuPDF
+llama-index-core
